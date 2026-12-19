@@ -2,7 +2,7 @@
 
 ## Credits & License
 
-**Cburnett Shogi Piece Set** — Copyright (C) 2026 [Your Name or GitHub Handle]
+**Cburnett Shogi Piece Set** — Copyright (C) 2026 brotopskeu
 
 Built by remixing and adapting open-source SVG pieces from:
 * **XBoard** (GNU Project / H.G. Muller) — GPL v3+
