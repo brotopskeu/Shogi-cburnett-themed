@@ -11,4 +11,3 @@ Built by remixing and adapting open-source SVG pieces from:
 * **Firi Piece Set** (James Faure / `jfaure`) — CC BY 4.0
 
 This combined piece set is licensed under the **GNU General Public License v3.0 or later** (`GPL-3.0-or-later`). See the `LICENSE` file for details.
-
